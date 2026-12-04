@@ -1,0 +1,9 @@
+{
+  "market": "Shenzhen",
+  "model": "Persistence",
+  "seed": "deterministic",
+  "params": {},
+  "size": 0,
+  "val_rmse": 1.576,
+  "seconds": 0.333
+}

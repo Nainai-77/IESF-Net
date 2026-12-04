@@ -1,0 +1,36 @@
+market,seed,category,category_label,gamma,lambda,half_life,unit,gamma_trainable,pii_mode
+Guangdong,11,Allocation,Allowance allocation,-3.365516,0.033961,20.4101,observation steps,True,memory
+Guangdong,23,Allocation,Allowance allocation,-3.511252,0.029422,23.5585,observation steps,True,memory
+Guangdong,37,Allocation,Allowance allocation,-3.421713,0.032135,21.5701,observation steps,True,memory
+Guangdong,53,Allocation,Allowance allocation,-3.331025,0.035132,19.7298,observation steps,True,memory
+Guangdong,71,Allocation,Allowance allocation,-3.421531,0.03214,21.5663,observation steps,True,memory
+Guangdong,11,Compliance,Compliance,-3.204275,0.039786,17.4218,observation steps,True,memory
+Guangdong,23,Compliance,Compliance,-3.352757,0.03439,20.1557,observation steps,True,memory
+Guangdong,37,Compliance,Compliance,-3.185836,0.040512,17.1097,observation steps,True,memory
+Guangdong,53,Compliance,Compliance,-3.265843,0.037454,18.5064,observation steps,True,memory
+Guangdong,71,Compliance,Compliance,-3.190842,0.040314,17.1939,observation steps,True,memory
+Guangdong,11,Offsets,CCER / offsets,-3.130979,0.042748,16.2147,observation steps,True,memory
+Guangdong,23,Offsets,CCER / offsets,-3.110202,0.043626,15.8883,observation steps,True,memory
+Guangdong,37,Offsets,CCER / offsets,-3.122473,0.043106,16.0802,observation steps,True,memory
+Guangdong,53,Offsets,CCER / offsets,-2.940438,0.051494,13.4608,observation steps,True,memory
+Guangdong,71,Offsets,CCER / offsets,-3.017987,0.047742,14.5187,observation steps,True,memory
+Guangdong,11,Coverage,Market expansion / coverage,-3.347386,0.034572,20.0496,observation steps,True,memory
+Guangdong,23,Coverage,Market expansion / coverage,-3.334129,0.035025,19.7901,observation steps,True,memory
+Guangdong,37,Coverage,Market expansion / coverage,-3.257739,0.037754,18.3598,observation steps,True,memory
+Guangdong,53,Coverage,Market expansion / coverage,-3.251384,0.03799,18.2456,observation steps,True,memory
+Guangdong,71,Coverage,Market expansion / coverage,-3.451779,0.031197,22.2181,observation steps,True,memory
+Guangdong,11,Trading,Trading rules,-2.798709,0.059107,11.727,observation steps,True,memory
+Guangdong,23,Trading,Trading rules,-2.712818,0.064241,10.7898,observation steps,True,memory
+Guangdong,37,Trading,Trading rules,-2.552662,0.074991,9.2431,observation steps,True,memory
+Guangdong,53,Trading,Trading rules,-2.692237,0.065534,10.5769,observation steps,True,memory
+Guangdong,71,Trading,Trading rules,-2.679138,0.06637,10.4436,observation steps,True,memory
+Guangdong,11,MRV,MRV / enforcement,-2.95987,0.050527,13.7183,observation steps,True,memory
+Guangdong,23,MRV,MRV / enforcement,-2.996554,0.048751,14.2181,observation steps,True,memory
+Guangdong,37,MRV,MRV / enforcement,-3.0277,0.047291,14.6571,observation steps,True,memory
+Guangdong,53,MRV,MRV / enforcement,-2.861251,0.055621,12.4619,observation steps,True,memory
+Guangdong,71,MRV,MRV / enforcement,-2.827218,0.057492,12.0563,observation steps,True,memory
+Guangdong,11,Finance,Carbon finance / liquidity,-2.545604,0.075502,9.1805,observation steps,True,memory
+Guangdong,23,Finance,Carbon finance / liquidity,-2.681141,0.066242,10.4639,observation steps,True,memory
+Guangdong,37,Finance,Carbon finance / liquidity,-2.440482,0.083531,8.2981,observation steps,True,memory
+Guangdong,53,Finance,Carbon finance / liquidity,-2.501916,0.078745,8.8025,observation steps,True,memory
+Guangdong,71,Finance,Carbon finance / liquidity,-2.602555,0.071468,9.6987,observation steps,True,memory

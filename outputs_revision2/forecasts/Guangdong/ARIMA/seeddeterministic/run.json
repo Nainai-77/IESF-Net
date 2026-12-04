@@ -1,0 +1,13 @@
+{
+  "market": "Guangdong",
+  "model": "ARIMA",
+  "seed": "deterministic",
+  "params": {
+    "p": 2,
+    "d": 0,
+    "q": 1
+  },
+  "size": 6,
+  "val_rmse": 1.333,
+  "seconds": 1.111
+}

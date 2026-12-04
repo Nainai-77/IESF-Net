@@ -1,0 +1,13 @@
+Market,Date,Weekday,Open,Close,Volume,Turnover,Source,Reason
+Guangdong,2024-07-20,Saturday,47.63,47.76,22378.0,985634.36,GDEA.csv & Official 9-Market Exchange XLS,Official annual compliance-season weekend trading session
+Guangdong,2024-07-21,Sunday,47.76,51.98,1005.0,52234.99,GDEA.csv & Official 9-Market Exchange XLS,Official annual compliance-season weekend trading session
+Guangdong,2024-07-27,Saturday,44.96,44.49,14939.0,669369.49,GDEA.csv & Official 9-Market Exchange XLS,Official annual compliance-season weekend trading session
+Guangdong,2024-07-28,Sunday,44.49,44.49,3.0,134.9,GDEA.csv & Official 9-Market Exchange XLS,Official annual compliance-season weekend trading session
+Guangdong,2025-07-12,Saturday,36.82,35.99,2584.0,92998.16,GDEA.csv & Official 9-Market Exchange XLS,Official annual compliance-season weekend trading session
+Guangdong,2025-07-13,Sunday,35.99,35.99,326.0,11884.0,GDEA.csv & Official 9-Market Exchange XLS,Official annual compliance-season weekend trading session
+Guangdong,2025-07-19,Saturday,33.14,33.44,22451.0,759657.0,GDEA.csv & Official 9-Market Exchange XLS,Official annual compliance-season weekend trading session
+Guangdong,2025-07-20,Sunday,33.44,33.41,7716.0,257797.47,GDEA.csv & Official 9-Market Exchange XLS,Official annual compliance-season weekend trading session
+Shenzhen,2025-08-23,Saturday,46.55,46.61,6919.0,322506.05,Official 9-Market Exchange XLS (SZEA),Official annual compliance-season weekend trading session
+Shenzhen,2025-08-24,Sunday,48.0,50.86,4351.0,221304.54,Official 9-Market Exchange XLS (SZEA),Official annual compliance-season weekend trading session
+Shenzhen,2025-08-30,Saturday,41.96,44.23,24199.0,933693.6,Official 9-Market Exchange XLS (SZEA),Official annual compliance-season weekend trading session
+Shenzhen,2025-08-31,Sunday,47.0,46.44,500.0,23500.0,Official 9-Market Exchange XLS (SZEA),Official annual compliance-season weekend trading session

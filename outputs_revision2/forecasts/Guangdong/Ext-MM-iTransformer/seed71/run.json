@@ -1,0 +1,18 @@
+{
+  "market": "Guangdong",
+  "model": "Ext-MM-iTransformer",
+  "seed": 71,
+  "params": {
+    "lookback": 30,
+    "width": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "dropout": 0.1,
+    "batch_size": 64
+  },
+  "size": 86212,
+  "val_rmse": 1.253035,
+  "best_epoch": 71,
+  "epochs_run": 91,
+  "seconds": 33.24
+}

@@ -1,0 +1,9 @@
+{
+  "market": "Hubei",
+  "model": "Persistence",
+  "seed": "deterministic",
+  "params": {},
+  "size": 0,
+  "val_rmse": 0.869,
+  "seconds": 1.694
+}

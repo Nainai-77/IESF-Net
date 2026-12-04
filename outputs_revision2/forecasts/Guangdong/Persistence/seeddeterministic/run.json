@@ -1,0 +1,9 @@
+{
+  "market": "Guangdong",
+  "model": "Persistence",
+  "seed": "deterministic",
+  "params": {},
+  "size": 0,
+  "val_rmse": 1.349,
+  "seconds": 0.285
+}

@@ -1,0 +1,13 @@
+{
+  "market": "Hubei",
+  "model": "ARIMA",
+  "seed": "deterministic",
+  "params": {
+    "p": 2,
+    "d": 1,
+    "q": 2
+  },
+  "size": 6,
+  "val_rmse": 0.842,
+  "seconds": 1.795
+}

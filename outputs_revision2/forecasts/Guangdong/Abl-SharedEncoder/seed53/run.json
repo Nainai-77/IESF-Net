@@ -1,0 +1,31 @@
+{
+  "market": "Guangdong",
+  "variant": "Abl-SharedEncoder",
+  "seed": 53,
+  "hparams": {
+    "d_model": 64,
+    "n_heads": 2,
+    "temporal_layers": 1,
+    "ff_dim": 128,
+    "dropout": 0.1,
+    "pii_hidden": 16,
+    "half_life": 12.0,
+    "scale_emb_dim": 8,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "eta": 0.01,
+    "lookbacks": [
+      10,
+      30,
+      60,
+      90
+    ]
+  },
+  "best_val_rmse": 0.554928,
+  "best_epoch": 71,
+  "epochs_run": 91,
+  "n_params": 533022,
+  "seconds": 153.82,
+  "hardware": "1x NVIDIA GeForce RTX 4090 (24 GB)"
+}

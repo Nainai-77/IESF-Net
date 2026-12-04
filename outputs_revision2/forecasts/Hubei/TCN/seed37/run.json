@@ -1,0 +1,18 @@
+{
+  "market": "Hubei",
+  "model": "TCN",
+  "seed": 37,
+  "params": {
+    "lookback": 10,
+    "width": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.1,
+    "batch_size": 64
+  },
+  "size": 38273,
+  "val_rmse": 0.877395,
+  "best_epoch": 52,
+  "epochs_run": 72,
+  "seconds": 17.23
+}

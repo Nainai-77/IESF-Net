@@ -1,0 +1,31 @@
+{
+  "market": "Hubei",
+  "variant": "Abl-Uniform30-NoText-S3",
+  "seed": 11,
+  "hparams": {
+    "d_model": 64,
+    "n_heads": 2,
+    "temporal_layers": 1,
+    "ff_dim": 128,
+    "dropout": 0.1,
+    "pii_hidden": 16,
+    "half_life": 12.0,
+    "scale_emb_dim": 8,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "eta": 0.01,
+    "lookbacks": [
+      30,
+      30,
+      30,
+      30
+    ]
+  },
+  "best_val_rmse": 0.335766,
+  "best_epoch": 59,
+  "epochs_run": 79,
+  "n_params": 573918,
+  "seconds": 139.05,
+  "hardware": "1x NVIDIA GeForce RTX 4090 (24 GB)"
+}

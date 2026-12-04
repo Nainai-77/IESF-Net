@@ -1,0 +1,31 @@
+{
+  "market": "Hubei",
+  "variant": "IESF-Net",
+  "seed": 11,
+  "hparams": {
+    "d_model": 64,
+    "n_heads": 2,
+    "temporal_layers": 1,
+    "ff_dim": 128,
+    "dropout": 0.1,
+    "pii_hidden": 16,
+    "half_life": 12.0,
+    "scale_emb_dim": 8,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "eta": 0.01,
+    "lookbacks": [
+      10,
+      30,
+      60,
+      90
+    ]
+  },
+  "best_val_rmse": 0.315697,
+  "best_epoch": 85,
+  "epochs_run": 105,
+  "n_params": 573918,
+  "seconds": 185.86,
+  "hardware": "1x NVIDIA GeForce RTX 4090 (24 GB)"
+}

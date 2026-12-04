@@ -1,0 +1,31 @@
+{
+  "market": "Hubei",
+  "walk_seed": 20261130,
+  "sigma": 1.037,
+  "realised_increment_sd": 1.0396177165065417,
+  "initial_level": 100.0,
+  "innovation_distribution": "iid Gaussian, zero drift",
+  "volume_turnover": "zero",
+  "n_runs": 5,
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "Numeric RMSE mean": 1.1151104265810239,
+  "Numeric RMSE sd": 0.005247836917847912,
+  "Persistence RMSE": 1.0966255061093415,
+  "DM on date-wise mean squared losses": {
+    "DM": -4.444877727379692,
+    "p": 8.794186926961976e-06,
+    "lag": 5,
+    "mean_diff": -0.04090579465399685,
+    "N": 393
+  },
+  "first_test_origin_price": 193.781044,
+  "first_test_target_price": 194.335147,
+  "first_test_target": "2024-05-07",
+  "last_test_target": "2025-12-31"
+}

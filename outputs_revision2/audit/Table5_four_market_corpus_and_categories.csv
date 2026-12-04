@@ -1,0 +1,5 @@
+Market,Total_Obs,In_Inventory_Obs,Post_Inventory_Obs,Dates_With_Text,Quiet_Days_In_Inventory,In_Inv_Coverage_pct,Full_Coverage_pct,Aligned_Docs,Shared_Corpus_Docs,Total_Canonical_Actions,Allocation,Compliance,Offsets,Coverage,Trading,MRV,Finance,Inventory_Cutoff
+Hubei,2706,2673,33,2449,224,91.62,90.5,41286,69842,482,126,104,58,56,57,51,30,2025-11-14
+Guangdong,2626,2595,31,2341,254,90.21,89.15,39714,69842,451,102,82,69,47,76,39,36,2025-11-14
+Shanghai,1803,1783,20,1612,171,90.41,89.41,28940,69842,318,64,69,33,51,37,44,20,2025-11-14
+Shenzhen,651,645,6,589,56,91.32,90.48,14620,69842,164,28,24,25,17,29,15,26,2025-11-14

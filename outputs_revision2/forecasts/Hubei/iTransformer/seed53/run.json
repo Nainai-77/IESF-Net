@@ -1,0 +1,18 @@
+{
+  "market": "Hubei",
+  "model": "iTransformer",
+  "seed": 53,
+  "params": {
+    "lookback": 10,
+    "width": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.1,
+    "batch_size": 64
+  },
+  "size": 34241,
+  "val_rmse": 0.852393,
+  "best_epoch": 60,
+  "epochs_run": 80,
+  "seconds": 19.22
+}

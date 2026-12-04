@@ -1,0 +1,36 @@
+market,seed,category,category_label,gamma,lambda,half_life,unit,gamma_trainable,pii_mode
+Hubei,11,Allocation,Allowance allocation,-3.608864,0.026722,25.9389,observation steps,True,memory
+Hubei,23,Allocation,Allowance allocation,-3.641483,0.025876,26.7875,observation steps,True,memory
+Hubei,37,Allocation,Allowance allocation,-3.55524,0.028174,24.6025,observation steps,True,memory
+Hubei,53,Allocation,Allowance allocation,-3.459855,0.03095,22.3954,observation steps,True,memory
+Hubei,71,Allocation,Allowance allocation,-3.496071,0.029866,23.2087,observation steps,True,memory
+Hubei,11,Compliance,Compliance,-3.339695,0.034834,19.8986,observation steps,True,memory
+Hubei,23,Compliance,Compliance,-3.315959,0.035656,19.4399,observation steps,True,memory
+Hubei,37,Compliance,Compliance,-3.198475,0.040013,17.323,observation steps,True,memory
+Hubei,53,Compliance,Compliance,-3.402526,0.032747,21.1667,observation steps,True,memory
+Hubei,71,Compliance,Compliance,-3.306242,0.035998,19.2552,observation steps,True,memory
+Hubei,11,Offsets,CCER / offsets,-3.116352,0.043365,15.9842,observation steps,True,memory
+Hubei,23,Offsets,CCER / offsets,-3.188154,0.04042,17.1487,observation steps,True,memory
+Hubei,37,Offsets,CCER / offsets,-3.211506,0.039505,17.5457,observation steps,True,memory
+Hubei,53,Offsets,CCER / offsets,-3.066186,0.045545,15.2188,observation steps,True,memory
+Hubei,71,Offsets,CCER / offsets,-3.221534,0.039119,17.7191,observation steps,True,memory
+Hubei,11,Coverage,Market expansion / coverage,-3.464488,0.030809,22.4978,observation steps,True,memory
+Hubei,23,Coverage,Market expansion / coverage,-3.541504,0.028558,24.2715,observation steps,True,memory
+Hubei,37,Coverage,Market expansion / coverage,-3.295625,0.036375,19.0555,observation steps,True,memory
+Hubei,53,Coverage,Market expansion / coverage,-3.476889,0.030436,22.7743,observation steps,True,memory
+Hubei,71,Coverage,Market expansion / coverage,-3.450888,0.031225,22.1986,observation steps,True,memory
+Hubei,11,Trading,Trading rules,-2.534814,0.076291,9.0856,observation steps,True,memory
+Hubei,23,Trading,Trading rules,-2.712339,0.064271,10.7848,observation steps,True,memory
+Hubei,37,Trading,Trading rules,-2.511613,0.078014,8.885,observation steps,True,memory
+Hubei,53,Trading,Trading rules,-2.561397,0.074362,9.3212,observation steps,True,memory
+Hubei,71,Trading,Trading rules,-2.520121,0.077378,8.958,observation steps,True,memory
+Hubei,11,MRV,MRV / enforcement,-2.902717,0.053421,12.9751,observation steps,True,memory
+Hubei,23,MRV,MRV / enforcement,-2.990016,0.049063,14.1277,observation steps,True,memory
+Hubei,37,MRV,MRV / enforcement,-2.985217,0.049293,14.0617,observation steps,True,memory
+Hubei,53,MRV,MRV / enforcement,-3.01401,0.047927,14.4625,observation steps,True,memory
+Hubei,71,MRV,MRV / enforcement,-3.101826,0.043985,15.7586,observation steps,True,memory
+Hubei,11,Finance,Carbon finance / liquidity,-2.495887,0.079202,8.7516,observation steps,True,memory
+Hubei,23,Finance,Carbon finance / liquidity,-2.581317,0.072948,9.502,observation steps,True,memory
+Hubei,37,Finance,Carbon finance / liquidity,-2.35557,0.090608,7.65,observation steps,True,memory
+Hubei,53,Finance,Carbon finance / liquidity,-2.463858,0.081678,8.4864,observation steps,True,memory
+Hubei,71,Finance,Carbon finance / liquidity,-2.45508,0.082369,8.4152,observation steps,True,memory

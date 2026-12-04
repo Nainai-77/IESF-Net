@@ -1,0 +1,13 @@
+{
+  "market": "Hubei",
+  "model": "XGBoost",
+  "seed": 53,
+  "params": {
+    "lookback": 10,
+    "max_depth": 2,
+    "learning_rate": 0.03
+  },
+  "size": "200 trees",
+  "val_rmse": 0.868818,
+  "seconds": 1.87
+}

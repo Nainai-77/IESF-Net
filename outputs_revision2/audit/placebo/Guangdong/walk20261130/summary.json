@@ -1,0 +1,31 @@
+{
+  "market": "Guangdong",
+  "walk_seed": 20261130,
+  "sigma": 1.348,
+  "realised_increment_sd": 1.3456298826957,
+  "initial_level": 100.0,
+  "innovation_distribution": "iid Gaussian, zero drift",
+  "volume_turnover": "zero",
+  "n_runs": 5,
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "Numeric RMSE mean": 1.365550502739255,
+  "Numeric RMSE sd": 0.007154216544063183,
+  "Persistence RMSE": 1.3475779313520304,
+  "DM on date-wise mean squared losses": {
+    "DM": -3.1492406111285085,
+    "p": 0.0016369535625994146,
+    "lag": 5,
+    "mean_diff": -0.04880284071590123,
+    "N": 393
+  },
+  "first_test_origin_price": 94.887747,
+  "first_test_target_price": 99.078141,
+  "first_test_target": "2024-05-21",
+  "last_test_target": "2025-12-31"
+}

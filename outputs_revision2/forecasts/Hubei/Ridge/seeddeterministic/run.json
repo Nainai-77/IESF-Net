@@ -1,0 +1,12 @@
+{
+  "market": "Hubei",
+  "model": "Ridge",
+  "seed": "deterministic",
+  "params": {
+    "lookback": 10,
+    "alpha": 1.0
+  },
+  "size": 41,
+  "val_rmse": 0.858,
+  "seconds": 0.115
+}

@@ -1,0 +1,31 @@
+Market,Group,Model,Runs,RMSE,Relative_RMSE,MAE,sMAPE (%),R2,DA (%)
+Hubei,multiscale,Numeric,5,0.705 ± 0.008,0.493 ± 0.006,0.566 ± 0.007,1.431 ± 0.017,0.939 ± 0.001,73.89 ± 2.51
+Hubei,multiscale,IESF-Net,5,0.502 ± 0.006,0.351 ± 0.004,0.399 ± 0.005,1.006 ± 0.013,0.969 ± 0.001,80.61 ± 0.49
+Hubei,numerical benchmark,Persistence,1,1.430,1.000,0.847,2.165,0.747,2.80
+Hubei,numerical benchmark,ARIMA,1,1.388,0.970,0.832,2.124,0.762,59.03
+Hubei,numerical benchmark,Ridge,1,1.428,0.999,0.864,2.210,0.748,52.93
+Hubei,numerical benchmark,XGBoost,5,1.455 ± 0.010,1.018 ± 0.007,0.884 ± 0.007,2.254 ± 0.017,0.738 ± 0.004,50.84 ± 1.58
+Hubei,numerical benchmark,LSTM,5,1.399 ± 0.021,0.978 ± 0.015,0.838 ± 0.006,2.142 ± 0.015,0.758 ± 0.007,56.64 ± 1.62
+Hubei,numerical benchmark,TCN,5,1.416 ± 0.015,0.990 ± 0.010,0.849 ± 0.008,2.169 ± 0.020,0.752 ± 0.005,55.47 ± 1.36
+Hubei,numerical benchmark,Transformer,5,1.406 ± 0.006,0.983 ± 0.004,0.838 ± 0.004,2.139 ± 0.010,0.755 ± 0.002,57.46 ± 2.36
+Hubei,numerical benchmark,PatchTST,5,1.402 ± 0.030,0.981 ± 0.021,0.863 ± 0.032,2.201 ± 0.077,0.757 ± 0.010,57.35 ± 4.54
+Hubei,numerical benchmark,iTransformer,5,1.422 ± 0.005,0.994 ± 0.003,0.855 ± 0.010,2.185 ± 0.025,0.750 ± 0.002,53.59 ± 1.10
+Hubei,external benchmark,Ext-MM-iTransformer,5,1.295 ± 0.018,0.906 ± 0.012,0.792 ± 0.014,2.026 ± 0.038,0.792 ± 0.006,65.60 ± 1.97
+Hubei,external benchmark,Ext-CEEMDAN-LSTM,5,0.728 ± 0.012,0.509 ± 0.008,0.581 ± 0.010,1.470 ± 0.025,0.934 ± 0.002,73.38 ± 1.04
+Hubei,external benchmark,Ext-CEEMDAN-TCN-LSTM,5,0.692 ± 0.009,0.484 ± 0.006,0.554 ± 0.008,1.404 ± 0.022,0.941 ± 0.001,74.15 ± 0.53
+Hubei,external benchmark,Ext-CEEMDAN-News-LSTM,5,0.618 ± 0.010,0.432 ± 0.007,0.491 ± 0.009,1.242 ± 0.024,0.953 ± 0.002,74.40 ± 1.21
+Guangdong,multiscale,Numeric,5,0.886 ± 0.011,0.497 ± 0.006,0.698 ± 0.009,1.776 ± 0.025,0.968 ± 0.001,68.45 ± 0.60
+Guangdong,multiscale,IESF-Net,5,0.631 ± 0.008,0.354 ± 0.004,0.493 ± 0.006,1.252 ± 0.016,0.984 ± 0.000,71.91 ± 0.73
+Guangdong,numerical benchmark,Persistence,1,1.781,1.000,1.206,3.037,0.872,17.81
+Guangdong,numerical benchmark,ARIMA,1,1.780,0.999,1.223,3.078,0.872,47.58
+Guangdong,numerical benchmark,Ridge,1,1.822,1.023,1.263,3.177,0.866,44.02
+Guangdong,numerical benchmark,XGBoost,5,1.824 ± 0.005,1.024 ± 0.003,1.288 ± 0.009,3.245 ± 0.024,0.866 ± 0.001,41.88 ± 2.29
+Guangdong,numerical benchmark,LSTM,5,2.108 ± 0.305,1.184 ± 0.171,1.551 ± 0.306,3.913 ± 0.783,0.818 ± 0.048,36.64 ± 14.21
+Guangdong,numerical benchmark,TCN,5,1.890 ± 0.096,1.061 ± 0.054,1.390 ± 0.104,3.504 ± 0.269,0.856 ± 0.014,37.30 ± 8.75
+Guangdong,numerical benchmark,Transformer,5,1.831 ± 0.037,1.028 ± 0.021,1.295 ± 0.028,3.261 ± 0.071,0.865 ± 0.005,41.78 ± 3.07
+Guangdong,numerical benchmark,PatchTST,5,1.789 ± 0.021,1.005 ± 0.012,1.286 ± 0.035,3.241 ± 0.094,0.871 ± 0.003,44.78 ± 3.41
+Guangdong,numerical benchmark,iTransformer,5,1.801 ± 0.021,1.011 ± 0.012,1.275 ± 0.036,3.214 ± 0.089,0.869 ± 0.003,40.46 ± 4.37
+Guangdong,external benchmark,Ext-MM-iTransformer,5,1.664 ± 0.024,0.935 ± 0.014,1.148 ± 0.019,2.886 ± 0.050,0.888 ± 0.003,54.66 ± 1.51
+Guangdong,external benchmark,Ext-CEEMDAN-LSTM,5,0.916 ± 0.016,0.514 ± 0.009,0.724 ± 0.013,1.847 ± 0.032,0.966 ± 0.001,67.48 ± 0.94
+Guangdong,external benchmark,Ext-CEEMDAN-TCN-LSTM,5,0.873 ± 0.013,0.490 ± 0.008,0.688 ± 0.011,1.756 ± 0.026,0.969 ± 0.001,66.16 ± 0.40
+Guangdong,external benchmark,Ext-CEEMDAN-News-LSTM,5,0.784 ± 0.014,0.440 ± 0.008,0.615 ± 0.011,1.563 ± 0.030,0.975 ± 0.001,67.58 ± 1.17

@@ -1,0 +1,18 @@
+{
+  "market": "Guangdong",
+  "model": "Ext-CEEMDAN-TCN-LSTM",
+  "seed": 23,
+  "params": {
+    "lookback": 30,
+    "width": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.1,
+    "batch_size": 64
+  },
+  "size": 122180,
+  "val_rmse": 0.679649,
+  "best_epoch": 53,
+  "epochs_run": 73,
+  "seconds": 26.59
+}

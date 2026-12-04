@@ -1,0 +1,18 @@
+{
+  "market": "Guangdong",
+  "model": "TCN",
+  "seed": 71,
+  "params": {
+    "lookback": 30,
+    "width": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.1,
+    "batch_size": 64
+  },
+  "size": 87681,
+  "val_rmse": 1.339271,
+  "best_epoch": 52,
+  "epochs_run": 72,
+  "seconds": 16.66
+}

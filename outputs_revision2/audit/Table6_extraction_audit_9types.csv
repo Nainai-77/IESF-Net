@@ -1,0 +1,10 @@
+Candidate_Type,Mapped_Memory_Categories,Sampled_Docs,Cat_Correct,Cat_Adjacent,Cat_NonAction,Mech_Correct,Mech_Inconsistent
+Allocation,Allocation (1-to-1),10,10,0,0,9,1
+Compliance,Compliance (1-to-1),10,10,0,0,10,0
+Offsets,Offsets (1-to-1),10,9,1,0,9,1
+Coverage,Coverage (1-to-1),10,9,1,0,8,2
+Trading,Trading (1-to-1),10,9,1,0,9,1
+MRV,MRV (1-to-1),10,9,1,0,9,1
+Finance,Finance (1-to-1),10,8,1,1,9,1
+multi_category,All matched categories concurrently,10,8,2,0,8,2
+amendment_cancellation,Category(ies) of revised rule,10,9,1,0,9,1

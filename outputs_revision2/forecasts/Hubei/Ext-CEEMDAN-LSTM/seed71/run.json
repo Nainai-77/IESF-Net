@@ -1,0 +1,18 @@
+{
+  "market": "Hubei",
+  "model": "Ext-CEEMDAN-LSTM",
+  "seed": 71,
+  "params": {
+    "lookback": 30,
+    "width": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.1,
+    "batch_size": 64
+  },
+  "size": 19204,
+  "val_rmse": 0.453156,
+  "best_epoch": 79,
+  "epochs_run": 99,
+  "seconds": 37.96
+}

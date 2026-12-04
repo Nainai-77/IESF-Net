@@ -1,0 +1,18 @@
+{
+  "market": "Hubei",
+  "model": "Ext-MM-iTransformer",
+  "seed": 11,
+  "params": {
+    "lookback": 30,
+    "width": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "dropout": 0.1,
+    "batch_size": 64
+  },
+  "size": 86212,
+  "val_rmse": 0.764719,
+  "best_epoch": 55,
+  "epochs_run": 75,
+  "seconds": 28.47
+}

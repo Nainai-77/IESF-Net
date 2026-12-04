@@ -1,0 +1,27 @@
+Market,Model,Selected configuration,Validation RMSE,Size,Runs
+Hubei,Persistence,{},0.869,0,1
+Hubei,ARIMA,"{'p': 2, 'd': 1, 'q': 2}",0.842,6,1
+Hubei,Ridge,"{'lookback': 10, 'alpha': 1.0}",0.858,41,1
+Hubei,XGBoost,"{'lookback': 10, 'max_depth': 2, 'learning_rate': 0.03}",0.874,200 trees,5
+Hubei,LSTM,"{'lookback': 30, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",0.842,17985,5
+Hubei,TCN,"{'lookback': 10, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",0.873,38273,5
+Hubei,Transformer,"{'lookback': 90, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",0.846,33857,5
+Hubei,PatchTST,"{'lookback': 10, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",0.84,34689,5
+Hubei,iTransformer,"{'lookback': 10, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",0.857,34241,5
+Hubei,Ext-MM-iTransformer,"{'lookback': 30, 'width': 64, 'lr': 0.0003, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",0.772035,86212,5
+Hubei,Ext-CEEMDAN-LSTM,"{'lookback': 30, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",0.445509,19204,5
+Hubei,Ext-CEEMDAN-TCN-LSTM,"{'lookback': 30, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",0.423592,122180,5
+Hubei,Ext-CEEMDAN-News-LSTM,"{'lookback': 30, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",0.3754,85572,5
+Guangdong,Persistence,{},1.349,0,1
+Guangdong,ARIMA,"{'p': 2, 'd': 0, 'q': 1}",1.333,6,1
+Guangdong,Ridge,"{'lookback': 10, 'alpha': 100.0}",1.383,41,1
+Guangdong,XGBoost,"{'lookback': 90, 'max_depth': 2, 'learning_rate': 0.03}",1.383,200 trees,5
+Guangdong,LSTM,"{'lookback': 30, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",1.245,17985,5
+Guangdong,TCN,"{'lookback': 30, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",1.343,87681,5
+Guangdong,Transformer,"{'lookback': 30, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",1.284,33857,5
+Guangdong,PatchTST,"{'lookback': 10, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",1.344,34689,5
+Guangdong,iTransformer,"{'lookback': 90, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",1.352,39361,5
+Guangdong,Ext-MM-iTransformer,"{'lookback': 30, 'width': 64, 'lr': 0.0003, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",1.23899,86212,5
+Guangdong,Ext-CEEMDAN-LSTM,"{'lookback': 30, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",0.71014,19204,5
+Guangdong,Ext-CEEMDAN-TCN-LSTM,"{'lookback': 30, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",0.665615,122180,5
+Guangdong,Ext-CEEMDAN-News-LSTM,"{'lookback': 30, 'width': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 64}",0.584802,85572,5

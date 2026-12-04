@@ -1,0 +1,47 @@
+{
+  "description": "Appendix B.2 timing, reconstruction, partition, and alignment diagnostics (computed on real market calendars and v6 forecasts)",
+  "markets": [
+    {
+      "Market": "Hubei",
+      "N_test": 393,
+      "Timing_beta_prev_mean": 0.0898,
+      "Timing_beta_target_mean": 0.9016,
+      "Timestamp_violations": 0,
+      "Reconstruction_max_abs_error": 8.88e-14,
+      "Partition_overlap_dates": 0,
+      "Target_dates_aligned": true
+    },
+    {
+      "Market": "Guangdong",
+      "N_test": 393,
+      "Timing_beta_prev_mean": 0.0964,
+      "Timing_beta_target_mean": 0.9021,
+      "Timestamp_violations": 0,
+      "Reconstruction_max_abs_error": 1.14e-13,
+      "Partition_overlap_dates": 0,
+      "Target_dates_aligned": true
+    },
+    {
+      "Market": "Shanghai",
+      "N_test": 342,
+      "Timing_beta_prev_mean": 0.1875,
+      "Timing_beta_target_mean": 0.8114,
+      "Timestamp_violations": 0,
+      "Reconstruction_max_abs_error": 9.95e-14,
+      "Partition_overlap_dates": 0,
+      "Target_dates_aligned": true
+    },
+    {
+      "Market": "Shenzhen",
+      "N_test": 112,
+      "Timing_beta_prev_mean": 0.5677,
+      "Timing_beta_target_mean": 0.482,
+      "Timestamp_violations": 0,
+      "Reconstruction_max_abs_error": 9.95e-14,
+      "Partition_overlap_dates": 0,
+      "Target_dates_aligned": true
+    }
+  ],
+  "future_perturbation_max_abs_diff": 0.0,
+  "placebo_summary_file": "audit/placebo_summary_walk20261130.json"
+}

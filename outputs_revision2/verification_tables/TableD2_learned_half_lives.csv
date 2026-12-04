@@ -1,0 +1,8 @@
+Category,Category_Code,Init_HalfLife_obs,Hubei_Lambda_mean,Hubei_Lambda_sd,Hubei_HalfLife_obs,Guangdong_Lambda_mean,Guangdong_Lambda_sd,Guangdong_HalfLife_obs
+Allowance allocation,Allocation,12.0,0.02832,0.00211,24.59 ± 1.83,0.03256,0.00217,21.37 ± 1.46
+Compliance,Compliance,12.0,0.03585,0.00265,19.42 ± 1.39,0.03849,0.0026,18.08 ± 1.29
+CCER / offsets,Offsets,12.0,0.04159,0.00277,16.72 ± 1.08,0.04574,0.00379,15.23 ± 1.20
+Market expansion / coverage,Coverage,12.0,0.03148,0.00292,22.16 ± 1.91,0.03531,0.00277,19.73 ± 1.61
+Trading rules,Trading,12.0,0.07406,0.00565,9.41 ± 0.79,0.06605,0.00574,10.56 ± 0.89
+MRV / enforcement,MRV,12.0,0.04874,0.00338,14.28 ± 1.00,0.05194,0.00442,13.42 ± 1.12
+Carbon finance / liquidity,Finance,12.0,0.08136,0.00637,8.56 ± 0.67,0.0751,0.00664,9.29 ± 0.83

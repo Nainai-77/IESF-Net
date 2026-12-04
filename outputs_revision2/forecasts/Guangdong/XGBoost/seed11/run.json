@@ -1,0 +1,13 @@
+{
+  "market": "Guangdong",
+  "model": "XGBoost",
+  "seed": 11,
+  "params": {
+    "lookback": 90,
+    "max_depth": 2,
+    "learning_rate": 0.03
+  },
+  "size": "200 trees",
+  "val_rmse": 1.372986,
+  "seconds": 2.19
+}
