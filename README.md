@@ -31,7 +31,7 @@ Supporting experimental outputs for the revised manuscript are archived in `outp
 
 ## Data and model inputs
 
-See [DATA.md](DATA.md) for data sources, market coverage, input file formats, feature dimensions and temporal alignment. Third-party copyrighted full-text news documents and binary model checkpoints (`*.pt`) are not distributed in this repository; public out-of-sample forecast series, audit artifacts, and summary tables are provided in `outputs_revision2/`.
+See [DATA.md](DATA.md) for data sources, market coverage, input file formats, feature dimensions and temporal alignment.
 
 ## Usage
 
